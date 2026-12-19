@@ -28,6 +28,7 @@
 
 - **Pytest (`backend/tests/`)**: `31 passed, 1 warning in 0.96s` (`test_api.py`, `test_imports.py`, `test_metrics.py`, `test_models.py`, `test_release_modules.py`).
 - **Frontend Production Build (`npm run build`)**: `tsc --noEmit && vite build` passed cleanly (`dist/assets/index-*.js` and CSS).
+- **GitHub Actions CI (`run 50460737321`)**: **VERIFIED GREEN** — `backend` (`pytest -v`, 22s) and `frontend` (`npm ci && npm run build`, 18s) both succeeded on `main` (`https://github.com/itzPardhiv/AdScope/actions/runs/50460737321`).
 - **Live End-to-End Journeys (8/8 PASSED)** against `http://127.0.0.1:8000/api/v1` and Vite proxy `http://localhost:5175/api/v1`.
 
 ## Remaining External Dependencies & Deployment Requirements
