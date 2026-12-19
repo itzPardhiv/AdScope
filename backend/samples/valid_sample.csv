@@ -1,0 +1,4 @@
+date,campaign_id,campaign_name,platform,impressions,clicks,cost,conversions,conversion_value,currency,campaign_status
+2026-12-20,demo-cmp-01,[DEMO] US Brand Search — Exact Match,Google Ads,24500,1420,1680.50,68,10744.00,USD,active
+2026-12-20,demo-cmp-04,[DEMO] Advantage+ Shopping — Prospecting,Meta Ads,118400,1980,2310.00,56,7952.00,USD,active
+2026-12-21,demo-cmp-01,[DEMO] US Brand Search — Exact Match,Google Ads,26100,1510,1740.20,73,11534.00,USD,active

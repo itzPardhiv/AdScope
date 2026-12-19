@@ -1,0 +1,4 @@
+date,campaign_id,impressions,clicks,cost,conversions,conversion_value,currency
+2026-12-25,demo-cmp-01,21000,1180,1420.00,54,8532.00,USD
+2026-12-25,demo-cmp-01,21500,1210,1450.00,55,8690.00,USD
+2026-12-26,demo-cmp-04,98000,1620,1920.00,45,6390.00,USD
